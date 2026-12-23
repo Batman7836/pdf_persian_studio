@@ -1,0 +1,722 @@
+{
+  "fig_p003_01.png": {
+    "page": 3,
+    "include": true
+  },
+  "fig_p005_01.png": {
+    "page": 5,
+    "include": true
+  },
+  "fig_p006_01.png": {
+    "page": 6,
+    "include": true
+  },
+  "fig_p007_01.png": {
+    "page": 7,
+    "include": true
+  },
+  "fig_p026_01.png": {
+    "page": 26,
+    "include": true
+  },
+  "fig_p027_01.png": {
+    "page": 27,
+    "include": true
+  },
+  "fig_p027_02.png": {
+    "page": 27,
+    "include": true
+  },
+  "fig_p029_01.png": {
+    "page": 29,
+    "include": true
+  },
+  "fig_p031_01.png": {
+    "page": 31,
+    "include": true
+  },
+  "fig_p033_01.png": {
+    "page": 33,
+    "include": true
+  },
+  "fig_p033_02.png": {
+    "page": 33,
+    "include": true
+  },
+  "fig_p035_01.png": {
+    "page": 35,
+    "include": true
+  },
+  "fig_p036_01.png": {
+    "page": 36,
+    "include": true
+  },
+  "fig_p037_01.png": {
+    "page": 37,
+    "include": true
+  },
+  "fig_p037_02.png": {
+    "page": 37,
+    "include": true
+  },
+  "fig_p039_01.png": {
+    "page": 39,
+    "include": true
+  },
+  "fig_p042_01.png": {
+    "page": 42,
+    "include": true
+  },
+  "fig_p043_01.png": {
+    "page": 43,
+    "include": true
+  },
+  "fig_p044_01.png": {
+    "page": 44,
+    "include": true
+  },
+  "fig_p046_01.png": {
+    "page": 46,
+    "include": true
+  },
+  "fig_p046_02.png": {
+    "page": 46,
+    "include": true
+  },
+  "fig_p049_01.png": {
+    "page": 49,
+    "include": true
+  },
+  "fig_p049_02.png": {
+    "page": 49,
+    "include": true
+  },
+  "fig_p053_01.png": {
+    "page": 53,
+    "include": true
+  },
+  "fig_p055_01.png": {
+    "page": 55,
+    "include": true
+  },
+  "fig_p055_02.png": {
+    "page": 55,
+    "include": true
+  },
+  "fig_p057_01.png": {
+    "page": 57,
+    "include": true
+  },
+  "fig_p058_01.png": {
+    "page": 58,
+    "include": true
+  },
+  "fig_p061_01.png": {
+    "page": 61,
+    "include": true
+  },
+  "fig_p063_01.png": {
+    "page": 63,
+    "include": true
+  },
+  "fig_p063_02.png": {
+    "page": 63,
+    "include": true
+  },
+  "fig_p065_01.png": {
+    "page": 65,
+    "include": true
+  },
+  "fig_p067_01.png": {
+    "page": 67,
+    "include": true
+  },
+  "fig_p067_02.png": {
+    "page": 67,
+    "include": true
+  },
+  "fig_p069_01.png": {
+    "page": 69,
+    "include": true
+  },
+  "fig_p070_01.png": {
+    "page": 70,
+    "include": true
+  },
+  "fig_p070_02.png": {
+    "page": 70,
+    "include": true
+  },
+  "fig_p072_01.png": {
+    "page": 72,
+    "include": true
+  },
+  "fig_p072_02.png": {
+    "page": 72,
+    "include": true
+  },
+  "fig_p073_01.png": {
+    "page": 73,
+    "include": true
+  },
+  "fig_p074_01.png": {
+    "page": 74,
+    "include": true
+  },
+  "fig_p077_01.png": {
+    "page": 77,
+    "include": true
+  },
+  "fig_p079_01.png": {
+    "page": 79,
+    "include": true
+  },
+  "fig_p081_01.png": {
+    "page": 81,
+    "include": true
+  },
+  "fig_p084_01.png": {
+    "page": 84,
+    "include": true
+  },
+  "fig_p086_01.png": {
+    "page": 86,
+    "include": true
+  },
+  "fig_p089_01.png": {
+    "page": 89,
+    "include": true
+  },
+  "fig_p089_02.png": {
+    "page": 89,
+    "include": true
+  },
+  "fig_p092_01.png": {
+    "page": 92,
+    "include": true
+  },
+  "fig_p092_02.png": {
+    "page": 92,
+    "include": true
+  },
+  "fig_p094_01.png": {
+    "page": 94,
+    "include": true
+  },
+  "fig_p098_01.png": {
+    "page": 98,
+    "include": true
+  },
+  "fig_p098_02.png": {
+    "page": 98,
+    "include": true
+  },
+  "fig_p100_01.png": {
+    "page": 100,
+    "include": true
+  },
+  "fig_p101_01.png": {
+    "page": 101,
+    "include": true
+  },
+  "fig_p103_01.png": {
+    "page": 103,
+    "include": true
+  },
+  "fig_p105_01.png": {
+    "page": 105,
+    "include": true
+  },
+  "fig_p107_01.png": {
+    "page": 107,
+    "include": true
+  },
+  "fig_p113_01.png": {
+    "page": 113,
+    "include": true
+  },
+  "fig_p113_02.png": {
+    "page": 113,
+    "include": true
+  },
+  "fig_p118_01.png": {
+    "page": 118,
+    "include": true
+  },
+  "fig_p118_02.png": {
+    "page": 118,
+    "include": true
+  },
+  "fig_p121_01.png": {
+    "page": 121,
+    "include": true
+  },
+  "fig_p126_01.png": {
+    "page": 126,
+    "include": true
+  },
+  "fig_p133_01.png": {
+    "page": 133,
+    "include": true
+  },
+  "fig_p136_01.png": {
+    "page": 136,
+    "include": true
+  },
+  "fig_p138_01.png": {
+    "page": 138,
+    "include": true
+  },
+  "fig_p141_01.png": {
+    "page": 141,
+    "include": true
+  },
+  "fig_p141_02.png": {
+    "page": 141,
+    "include": true
+  },
+  "fig_p149_01.png": {
+    "page": 149,
+    "include": true
+  },
+  "fig_p151_01.png": {
+    "page": 151,
+    "include": true
+  },
+  "fig_p159_01.png": {
+    "page": 159,
+    "include": true
+  },
+  "fig_p167_01.png": {
+    "page": 167,
+    "include": true
+  },
+  "fig_p173_01.png": {
+    "page": 173,
+    "include": true
+  },
+  "fig_p176_01.png": {
+    "page": 176,
+    "include": true
+  },
+  "fig_p182_01.png": {
+    "page": 182,
+    "include": true
+  },
+  "fig_p183_01.png": {
+    "page": 183,
+    "include": true
+  },
+  "fig_p184_01.png": {
+    "page": 184,
+    "include": true
+  },
+  "fig_p186_01.png": {
+    "page": 186,
+    "include": true
+  },
+  "fig_p187_01.png": {
+    "page": 187,
+    "include": true
+  },
+  "fig_p191_01.png": {
+    "page": 191,
+    "include": true
+  },
+  "fig_p193_01.png": {
+    "page": 193,
+    "include": true
+  },
+  "fig_p195_01.png": {
+    "page": 195,
+    "include": true
+  },
+  "fig_p195_02.png": {
+    "page": 195,
+    "include": true
+  },
+  "fig_p195_03.png": {
+    "page": 195,
+    "include": true
+  },
+  "fig_p199_01.png": {
+    "page": 199,
+    "include": true
+  },
+  "fig_p201_01.png": {
+    "page": 201,
+    "include": true
+  },
+  "fig_p202_01.png": {
+    "page": 202,
+    "include": true
+  },
+  "fig_p206_01.png": {
+    "page": 206,
+    "include": true
+  },
+  "fig_p207_01.png": {
+    "page": 207,
+    "include": true
+  },
+  "fig_p208_01.png": {
+    "page": 208,
+    "include": true
+  },
+  "fig_p216_01.png": {
+    "page": 216,
+    "include": true
+  },
+  "fig_p221_01.png": {
+    "page": 221,
+    "include": true
+  },
+  "fig_p224_01.png": {
+    "page": 224,
+    "include": true
+  },
+  "fig_p249_01.png": {
+    "page": 249,
+    "include": true
+  },
+  "fig_p250_01.png": {
+    "page": 250,
+    "include": true
+  },
+  "fig_p251_01.png": {
+    "page": 251,
+    "include": true
+  },
+  "fig_p253_01.png": {
+    "page": 253,
+    "include": true
+  },
+  "fig_p259_01.png": {
+    "page": 259,
+    "include": true
+  },
+  "fig_p262_01.png": {
+    "page": 262,
+    "include": true
+  },
+  "fig_p262_02.png": {
+    "page": 262,
+    "include": true
+  },
+  "fig_p264_01.png": {
+    "page": 264,
+    "include": true
+  },
+  "fig_p264_02.png": {
+    "page": 264,
+    "include": true
+  },
+  "fig_p266_01.png": {
+    "page": 266,
+    "include": true
+  },
+  "fig_p268_01.png": {
+    "page": 268,
+    "include": true
+  },
+  "fig_p271_01.png": {
+    "page": 271,
+    "include": true
+  },
+  "fig_p274_01.png": {
+    "page": 274,
+    "include": true
+  },
+  "fig_p277_01.png": {
+    "page": 277,
+    "include": true
+  },
+  "fig_p278_01.png": {
+    "page": 278,
+    "include": true
+  },
+  "fig_p278_02.png": {
+    "page": 278,
+    "include": true
+  },
+  "fig_p279_01.png": {
+    "page": 279,
+    "include": true
+  },
+  "fig_p279_02.png": {
+    "page": 279,
+    "include": true
+  },
+  "fig_p284_01.png": {
+    "page": 284,
+    "include": true
+  },
+  "fig_p286_01.png": {
+    "page": 286,
+    "include": true
+  },
+  "fig_p289_01.png": {
+    "page": 289,
+    "include": true
+  },
+  "fig_p294_01.png": {
+    "page": 294,
+    "include": true
+  },
+  "fig_p296_01.png": {
+    "page": 296,
+    "include": true
+  },
+  "fig_p300_01.png": {
+    "page": 300,
+    "include": true
+  },
+  "fig_p300_02.png": {
+    "page": 300,
+    "include": true
+  },
+  "fig_p302_01.png": {
+    "page": 302,
+    "include": true
+  },
+  "fig_p306_01.png": {
+    "page": 306,
+    "include": true
+  },
+  "fig_p308_01.png": {
+    "page": 308,
+    "include": true
+  },
+  "fig_p312_01.png": {
+    "page": 312,
+    "include": true
+  },
+  "fig_p315_01.png": {
+    "page": 315,
+    "include": true
+  },
+  "fig_p319_01.png": {
+    "page": 319,
+    "include": true
+  },
+  "fig_p323_01.png": {
+    "page": 323,
+    "include": true
+  },
+  "fig_p325_01.png": {
+    "page": 325,
+    "include": true
+  },
+  "fig_p326_01.png": {
+    "page": 326,
+    "include": true
+  },
+  "fig_p329_01.png": {
+    "page": 329,
+    "include": true
+  },
+  "fig_p334_01.png": {
+    "page": 334,
+    "include": true
+  },
+  "fig_p338_01.png": {
+    "page": 338,
+    "include": true
+  },
+  "fig_p341_01.png": {
+    "page": 341,
+    "include": true
+  },
+  "fig_p343_01.png": {
+    "page": 343,
+    "include": true
+  },
+  "fig_p346_01.png": {
+    "page": 346,
+    "include": true
+  },
+  "fig_p351_01.png": {
+    "page": 351,
+    "include": true
+  },
+  "fig_p360_01.png": {
+    "page": 360,
+    "include": true
+  },
+  "fig_p361_01.png": {
+    "page": 361,
+    "include": true
+  },
+  "fig_p362_01.png": {
+    "page": 362,
+    "include": true
+  },
+  "fig_p364_01.png": {
+    "page": 364,
+    "include": true
+  },
+  "fig_p366_01.png": {
+    "page": 366,
+    "include": true
+  },
+  "fig_p367_01.png": {
+    "page": 367,
+    "include": true
+  },
+  "fig_p367_02.png": {
+    "page": 367,
+    "include": true
+  },
+  "fig_p374_01.png": {
+    "page": 374,
+    "include": true
+  },
+  "fig_p376_01.png": {
+    "page": 376,
+    "include": true
+  },
+  "fig_p380_01.png": {
+    "page": 380,
+    "include": true
+  },
+  "fig_p382_01.png": {
+    "page": 382,
+    "include": true
+  },
+  "fig_p383_01.png": {
+    "page": 383,
+    "include": true
+  },
+  "fig_p385_01.png": {
+    "page": 385,
+    "include": true
+  },
+  "fig_p387_01.png": {
+    "page": 387,
+    "include": true
+  },
+  "fig_p388_01.png": {
+    "page": 388,
+    "include": true
+  },
+  "fig_p390_01.png": {
+    "page": 390,
+    "include": true
+  },
+  "fig_p390_02.png": {
+    "page": 390,
+    "include": true
+  },
+  "fig_p390_03.png": {
+    "page": 390,
+    "include": true
+  },
+  "fig_p391_01.png": {
+    "page": 391,
+    "include": true
+  },
+  "fig_p391_02.png": {
+    "page": 391,
+    "include": true
+  },
+  "fig_p398_01.png": {
+    "page": 398,
+    "include": true
+  },
+  "fig_p400_01.png": {
+    "page": 400,
+    "include": true
+  },
+  "fig_p403_01.png": {
+    "page": 403,
+    "include": true
+  },
+  "fig_p405_01.png": {
+    "page": 405,
+    "include": true
+  },
+  "fig_p405_02.png": {
+    "page": 405,
+    "include": true
+  },
+  "fig_p408_01.png": {
+    "page": 408,
+    "include": true
+  },
+  "fig_p411_01.png": {
+    "page": 411,
+    "include": true
+  },
+  "fig_p413_01.png": {
+    "page": 413,
+    "include": true
+  },
+  "fig_p415_01.png": {
+    "page": 415,
+    "include": true
+  },
+  "fig_p422_01.png": {
+    "page": 422,
+    "include": true
+  },
+  "fig_p425_01.png": {
+    "page": 425,
+    "include": true
+  },
+  "fig_p431_01.png": {
+    "page": 431,
+    "include": true
+  },
+  "fig_p434_01.png": {
+    "page": 434,
+    "include": true
+  },
+  "fig_p435_01.png": {
+    "page": 435,
+    "include": true
+  },
+  "fig_p437_01.png": {
+    "page": 437,
+    "include": true
+  },
+  "fig_p441_01.png": {
+    "page": 441,
+    "include": true
+  },
+  "fig_p443_01.png": {
+    "page": 443,
+    "include": true
+  },
+  "fig_p446_01.png": {
+    "page": 446,
+    "include": true
+  },
+  "fig_p447_01.png": {
+    "page": 447,
+    "include": true
+  },
+  "fig_p448_01.png": {
+    "page": 448,
+    "include": true
+  },
+  "fig_p448_02.png": {
+    "page": 448,
+    "include": true
+  },
+  "fig_p449_01.png": {
+    "page": 449,
+    "include": true
+  },
+  "fig_p463_01.png": {
+    "page": 463,
+    "include": true
+  },
+  "fig_p463_02.png": {
+    "page": 463,
+    "include": true
+  },
+  "fig_p469_01.png": {
+    "page": 469,
+    "include": true
+  }
+}

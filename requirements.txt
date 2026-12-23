@@ -1,0 +1,8 @@
+streamlit>=1.38.0
+pymupdf>=1.24.0
+markdown>=3.6
+opencv-python-headless>=4.10.0
+numpy>=1.26.0
+pillow>=10.0.0
+playwright>=1.48.0
+google-genai>=1.0.0
